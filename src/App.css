@@ -1,4 +1,4 @@
-.App {
+/* .App {
   text-align: center;
 }
 
@@ -35,4 +35,18 @@
   to {
     transform: rotate(360deg);
   }
+} */
+
+
+body{
+  background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20240329/pngtree-rows-of-dumbbells-in-the-gym-image_15662386.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.tb td{
+  color: whitesmoke;
+}
+button{
+  border-radius: 10px;
+  cursor: pointer;
 }
