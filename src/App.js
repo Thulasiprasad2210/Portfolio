@@ -12,7 +12,7 @@ function App() {
           <thead>
             <tr>
               <th>Day</th>
-              <th>Workouts</th>
+              <th>Workout</th>
             </tr>
           </thead>
           <tbody>
