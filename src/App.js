@@ -11,7 +11,7 @@ function App() {
         <table border="1" rules="all" cellPadding="20px" className='tb'>
           <thead>
             <tr>
-              <th>Days</th>
+              <th>Day</th>
               <th>Workouts</th>
             </tr>
           </thead>
